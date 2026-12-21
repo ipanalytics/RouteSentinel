@@ -8,7 +8,8 @@ version = "0.1.0"
 description = "Daily route-security snapshot analyzer for BGP RIB dumps and RPKI VRP JSON."
 readme = "README.md"
 requires-python = ">=3.11"
-license = { file = "LICENSE" }
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 authors = [
   { name = "RouteSentinel maintainers" }
 ]
@@ -27,7 +28,6 @@ classifiers = [
   "Environment :: Console",
   "Intended Audience :: Information Technology",
   "Intended Audience :: Telecommunications Industry",
-  "License :: OSI Approved :: MIT License",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.11",
   "Topic :: Internet",

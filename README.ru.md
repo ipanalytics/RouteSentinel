@@ -249,4 +249,5 @@ origin_asn,invalid_prefix_origin_pairs
 
 ## Лицензия
 
-MIT. См. [LICENSE](LICENSE).
+MITNC-1.0 (MIT + No Claude) — полный текст в [`LICENSE`](./LICENSE). Сторонние данные и источники сохраняют свои условия.
+
