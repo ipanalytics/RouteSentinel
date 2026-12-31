@@ -20,20 +20,20 @@ state instead of peer-level duplicate visibility rows.
 ## Latest Snapshot
 
 <!-- routesentinel-stats:start -->
-Last successful snapshot: **2026-12-30**
-Release assets: [2026-12-30](https://github.com/ipanalytics/RouteSentinel/releases/tag/data-current)
-Release updated: **2026-12-30 13:45 UTC**
+Last successful snapshot: **2026-12-31**
+Release assets: [2026-12-31](https://github.com/ipanalytics/RouteSentinel/releases/tag/data-current)
+Release updated: **2026-12-31 13:57 UTC**
 
 | Metric | Value |
 | --- | ---: |
 | Collectors | rrc00, rrc01, rrc10 |
-| Unique prefixes | 1,463,502 |
-| Unique prefix-origin pairs | 1,473,759 |
-| RPKI valid | 1,083,877 |
-| RPKI invalid | 3,761 |
-| Unique invalid prefixes | 3,714 |
-| RPKI not-found | 386,121 |
-| RPKI coverage ratio | 73.55% |
+| Unique prefixes | 1,463,116 |
+| Unique prefix-origin pairs | 1,473,367 |
+| RPKI valid | 1,083,834 |
+| RPKI invalid | 3,700 |
+| Unique invalid prefixes | 3,654 |
+| RPKI not-found | 385,833 |
+| RPKI coverage ratio | 73.56% |
 
 _This block is updated after the GitHub Release is successfully published._
 <!-- routesentinel-stats:end -->
